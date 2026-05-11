@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+# Uncomment if using GitHub Actions to build releases instead of committing main.js
+# main.js
+
+# User-specific plugin data (contains local paths and personal settings)
+data.json
+
+# Claude Code local config and memory
+.claude/
+memory/
+
+# Local build artifacts
+build-number.json

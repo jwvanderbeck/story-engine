@@ -1,0 +1,10 @@
+{
+  "id": "story-engine",
+  "name": "Story Engine",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "AI-collaborative fiction writing assistant. Wraps Claude Code as a subprocess for inline document interactions, chat, and vault-wide consistency management.",
+  "author": "John",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}
